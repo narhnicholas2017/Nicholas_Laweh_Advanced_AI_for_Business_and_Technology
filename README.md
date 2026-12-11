@@ -64,6 +64,22 @@ This repository documents my academic learning and practical development in data
 
 The projects are intended for educational and professional portfolio purposes. Dataset sources, methodological limitations, and AI assistance should be considered when interpreting the results.
 
+## Reflection
+
+Throughout this course, I learned how Python, data analytics, machine learning, and artificial intelligence can be applied to solve business problems.
+
+The seven projects helped me develop practical skills in data preprocessing, handling missing values, identifying outliers, exploratory data analysis, data visualization, customer segmentation, and business risk analysis. I also gained a better understanding of how data can support decision-making in human resources, finance, retail, and business operations.
+
+These projects have prepared me for real-world machine learning tasks by strengthening my ability to analyze data, identify patterns, interpret results, and communicate meaningful insights. They have also improved my problem-solving skills and understanding of how artificial intelligence can support business performance and productivity.
+
+## AI Statement
+
+Throughout this course, I used generative AI, particularly ChatGPT, as a learning and coding support tool. I used it to help develop and understand Python code, identify and resolve coding errors, explain analytical concepts, interpret results, and improve the presentation of my projects. Generative AI also supported the organization and documentation of my project portfolio. Its assistance helped me strengthen my understanding of data analytics, machine learning, and their applications to business problems.
+
+## Link to the Project Notebooks
+
+[View All Seven Project Notebooks on Google Drive](https://drive.google.com/drive/folders/1c1sfF7wX2FZL_Buhj9L2xGFi6jOTBhu5?usp=sharing)
+
 ## Author
 
 **Nicholas Laweh**
